@@ -15,7 +15,7 @@ The Database consists of 3 tables:
 
 
 ### user
-Has the User Information
+Has the User Information  
 | Fieldname   | Type               | description                        |
 |-------------|--------------------|------------------------------------|
 | id          | INT auto_increment | ID of the User                     |
